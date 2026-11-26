@@ -10,7 +10,8 @@ standardise the variables and apply:
 - Reduced K-means, Factorial K-means, Clustering and Disjoint PCA (CDPCA) and Double K-means
 
 The methods are compared with the pseudo-F index, silhouette values, explained variance
-and contingency tables between the resulting partitions.
+and contingency tables between the resulting partitions. An evaluation of the results obtained is presented in the 
+Word file `INDIVIDUAL PROJECT.docx`
 
 ## Requirements
 MATLAB, Statistics and Machine Learning Toolbox.
