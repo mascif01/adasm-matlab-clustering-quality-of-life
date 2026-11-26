@@ -18,3 +18,8 @@ MATLAB, Statistics and Machine Learning Toolbox.
 The script uses functions from the course by Prof. Maurizio Vichi
 (WSPP, WSP, PD, psF, kmeansVICHI, REDKM, FKM, CDPCA, DKM, Verultrametrica).
 They are not included in this repository.
+
+## Files
+- `quality_of_life_script.m`: the full script
+- `QLCit24.m`: the data already translated into matrix form for MATLAB  
+- `INDIVIDUAL PROJECT.docx`: the result's evaluation
